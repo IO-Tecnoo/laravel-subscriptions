@@ -36,22 +36,33 @@ It's simple architecture, accompanied by powerful underlying to afford solid pla
 
 ## Installation
 
-1. Install the package via composer:
+1. Add this object to in your composer.json
     ```shell
-    composer require laravelcm/laravel-subscriptions
+        
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/IO-Tecnoo/laravel-subscriptions.git"
+        }
+    ]
+    ```
+2. Install the package via composer:
+    ```shell
+   
+    composer require laravelcm/laravel-subscriptions:steps
     ```
 
-2. Publish resources (migrations and config files):
+3. Publish resources (migrations and config files):
     ```shell
     php artisan vendor:publish --provider="Laravelcm\Subscriptions\SubscriptionServiceProvider"
     ```
 
-3. Execute migrations via the following command:
+4. Execute migrations via the following command:
     ```shell
     php artisan migrate
     ```
 
-4. Done!
+5. Done!
 
 
 ## Usage
